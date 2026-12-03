@@ -30,18 +30,18 @@ function dropPetals() {
   const layer = document.createElement("div");
   layer.className = "petals";
   layer.setAttribute("aria-hidden", "true");
-  for (let i = 0; i < 28; i++) {
+  for (let i = 0; i < 80; i++) {
     const petal = document.createElement("i");
     petal.style.left = Math.random() * 100 + "%";
     petal.style.scale = 0.6 + Math.random() * 0.7;
     petal.style.animationDuration = 4 + Math.random() * 3 + "s";
-    petal.style.animationDelay = 0.4 + Math.random() * 2 + "s";
+    petal.style.animationDelay = 0.4 + Math.random() * 4 + "s";
     petal.style.setProperty("--drift", Math.random() * 160 - 80 + "px");
     petal.style.setProperty("--spin", Math.random() * 720 - 360 + "deg");
     layer.append(petal);
   }
   document.body.append(layer);
-  setTimeout(() => layer.remove(), 10000);
+  setTimeout(() => layer.remove(), 12000);
 }
 // The menu links and one-finger swipes must not move a locked page either.
 document.querySelectorAll("nav a").forEach((link) => {
