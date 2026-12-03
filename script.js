@@ -28,8 +28,28 @@ document.querySelectorAll(".cover").forEach((cover) => {
   cover.addEventListener("click", () => {
     cover.parentElement.classList.add("open");
     lockScrolling(false);
+    dropPetals();
   });
 });
+// A short shower of lotus petals, removed once they have fallen.
+function dropPetals() {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const layer = document.createElement("div");
+  layer.className = "petals";
+  layer.setAttribute("aria-hidden", "true");
+  for (let i = 0; i < 28; i++) {
+    const petal = document.createElement("i");
+    petal.style.left = Math.random() * 100 + "%";
+    petal.style.scale = 0.6 + Math.random() * 0.7;
+    petal.style.animationDuration = 4 + Math.random() * 3 + "s";
+    petal.style.animationDelay = 0.4 + Math.random() * 2 + "s";
+    petal.style.setProperty("--drift", Math.random() * 160 - 80 + "px");
+    petal.style.setProperty("--spin", Math.random() * 720 - 360 + "deg");
+    layer.append(petal);
+  }
+  document.body.append(layer);
+  setTimeout(() => layer.remove(), 10000);
+}
 // The menu links and one-finger swipes must not move a locked page either.
 document.querySelectorAll("nav a").forEach((link) => {
   link.addEventListener("click", (event) => { if (isLocked()) event.preventDefault(); });
