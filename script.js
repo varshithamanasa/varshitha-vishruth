@@ -30,7 +30,7 @@ function dropPetals() {
   const layer = document.createElement("div");
   layer.className = "petals";
   layer.setAttribute("aria-hidden", "true");
-  for (let i = 0; i < 80; i++) {
+  for (let i = 0; i < 40; i++) {
     const petal = document.createElement("i");
     petal.style.left = Math.random() * 100 + "%";
     petal.style.scale = 0.6 + Math.random() * 0.7;
