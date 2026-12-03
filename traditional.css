@@ -14,7 +14,7 @@ footer .footer-om { margin-top: 30px; font: 500 20px/2 "Noto Serif Kannada", ser
 /* the rest is centred, between the flower sprig and the lower lotuses */
 .invite-words { position: absolute; top: 22cqw; height: 119cqw; left: 18cqw; right: 18cqw; display: flex; flex-direction: column; justify-content: center; gap: 3.46cqw;
   font: 600 4.32cqw/1.32 "Cormorant Garamond", Georgia, serif; font-variant-numeric: lining-nums; }
-.request { font-style: italic; padding: 0 2cqw; position: relative; top: -9cqw; }
+.request { font-style: italic; padding: 0 2cqw; position: relative; top: -4.8cqw; }
 .invite-words h1, .invite-words h2 { font: 400 12.96cqw/1.15 "Great Vibes", cursive; color: #ffe8ac; margin: 0; white-space: nowrap; }
 .invite-words .amp { font: 400 5.94cqw/.9 "Great Vibes", cursive; color: #ffe8ac; }
 .date { text-transform: uppercase; letter-spacing: .18em; font-size: 3.78cqw; margin-top: 3.24cqw; }
@@ -158,7 +158,7 @@ footer .divider svg { width: 32px; height: 21px; }
 body.traditional .card ul { display: flex; flex-direction: column; justify-content: center; }
 
 /* Names and date follow the invite sentence upwards, to even out the spacing */
-.invite-words > :not(.request) { position: relative; top: -2cqw; }
+.invite-words > :not(.request) { position: relative; top: -1cqw; }
 
 /* Date and temple set as one piece: THURSDAY between fine gold lines, then the temple under a small diamond */
 .date { display: flex; flex-direction: column; align-items: center; font-size: 3.4cqw; letter-spacing: .38em; color: #f6dfa2; }
@@ -168,3 +168,7 @@ body.traditional .card ul { display: flex; flex-direction: column; justify-conte
 .date .day-name { display: flex; align-items: center; gap: 2.6cqw; }
 .date .day-name::before, .date .day-name::after { content: ""; width: 10cqw; height: 1px; background: linear-gradient(90deg, transparent, #e3c27a); }
 .date .day-name::after { transform: scaleX(-1); }
+
+/* The blessing: one phrase per line, with the gaps below tightened to make room */
+.invite-words { gap: 2.3cqw; }
+.invite-words .request { font-size: 4.2cqw; line-height: 1.35; white-space: nowrap; padding: 0; align-self: center; }
