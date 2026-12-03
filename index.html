@@ -10,8 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Mulish:wght@400;600&family=Noto+Serif+Kannada:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=40">
-  <link rel="stylesheet" href="traditional.css?v=40">
+  <link rel="stylesheet" href="style.css?v=58">
+  <link rel="stylesheet" href="traditional.css?v=58">
   <noscript><style>.cover { display: none; } .invite-top, .invite-words > * { opacity: 1 !important; }</style></noscript>
 </head>
 <body class="traditional">
@@ -27,6 +27,7 @@
 <article class="invite-card trad-only" aria-label="Wedding invitation">
   <div class="book">
   <div class="template">
+    <img class="elephant" src="images/elephant.png" alt="" width="392" height="656">
     <div class="invite-top">
       <p class="om" lang="kn">ಓಂ ಶ್ರೀ ಗಣೇಶಾಯ ನಮಃ</p>
     </div>
@@ -69,7 +70,7 @@
     <div><strong id="cd-mins">0</strong><span>Minutes</span></div>
     <div><strong id="cd-secs">0</strong><span>Seconds</span></div>
   </div>
-  <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSfiQAQg2mRw57GE8Tck1y_NnE_fe-71mMIX1eUj4sdcQ4Ieeg/viewform" target="_blank" rel="noopener">RSVP</a>
+  <a class="button" id="rsvp" href="https://docs.google.com/forms/d/e/1FAIpQLSfiQAQg2mRw57GE8Tck1y_NnE_fe-71mMIX1eUj4sdcQ4Ieeg/viewform" target="_blank" rel="noopener">RSVP</a>
 </article>
 
 <main>
@@ -80,6 +81,7 @@
     <div class="cards">
 
       <article class="card">
+        <svg class="card-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8C39 17 40 25 32 31C24 25 25 17 32 8ZM8 36H56C53 47 44 52 32 52C20 52 11 47 8 36ZM24 52L21 58H43L40 52M32 31V36"/></svg>
         <p class="day"><strong>11</strong><span>February 2027<br>Thursday</span></p>
         <h3>Wedding</h3>
         <ul>
@@ -94,6 +96,7 @@
       </article>
 
       <article class="card">
+        <svg class="card-icon" viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-12 20 34)"><path d="M10 14H30C30 28 26 34 20 34C14 34 10 28 10 14ZM20 34V54M12 54H28M11 22H29"/></g><g transform="rotate(12 44 34)"><path d="M34 14H54C54 28 50 34 44 34C38 34 34 28 34 14ZM44 34V54M36 54H52M35 22H53"/></g><path d="M32 4V10M24 7L27 11M40 7L37 11"/></svg>
         <p class="day"><strong>12</strong><span>February 2027<br>Friday</span></p>
         <h3>Cocktail Party</h3>
         <ul>
@@ -108,13 +111,6 @@
 
     </div>
   </section>
-
-  <section id="rsvp" class="rsvp">
-    <p class="eyebrow">Will you join us?</p>
-    <h2>RSVP</h2>
-    <p id="rsvp-note">Our RSVP form opens soon. Please check back.</p>
-    <a class="button" id="rsvp-button" target="_blank" rel="noopener" hidden>Reply now</a>
-  </section>
 </main>
 
 <footer>
@@ -124,7 +120,6 @@
   <div class="divider" aria-hidden="true"><svg viewBox="0 0 48 32"><path d="M24 3C29 10 29 19 24 27C19 19 19 10 24 3ZM11 9C19 11 23 18 24 27C16 26 11 19 11 9ZM37 9C29 11 25 18 24 27C32 26 37 19 37 9ZM2 18C11 16 19 20 24 27C15 31 6 27 2 18ZM46 18C37 16 29 20 24 27C33 31 42 27 46 18Z"/></svg></div>
 </footer>
 
-<script src="config.js?v=40"></script>
-<script src="script.js?v=40"></script>
+<script src="script.js?v=58"></script>
 </body>
 </html>

@@ -118,3 +118,32 @@ html.locked, html.locked body { overflow: hidden; overscroll-behavior: none; }
   .book.open .invite-top, .book.open .invite-words > * { animation: none; }
 }
 footer .divider { margin: 22px auto 0; }
+
+/* Event cards: a tall double-lined arch with an icon under its crown */
+body.traditional .card { position: relative; border-radius: 999px 999px 14px 14px; border-width: 2px; padding-top: 46px; margin-top: 8px; }
+body.traditional .card::before { content: ""; position: absolute; top: -9px; left: 50%; width: 14px; height: 14px; translate: -50% 0; rotate: 45deg;
+  background: var(--wine); border: 2px solid var(--gold); }
+.card-icon { width: 64px; height: 64px; align-self: center; flex: none; margin-bottom: 10px; fill: none; stroke: #ffe8ac; stroke-width: 2.2;
+  stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 1px 3px rgba(24, 36, 18, .7)); }
+/* The menu's RSVP link lands on the button, clear of the menu bar */
+#rsvp { scroll-margin-top: 140px; }
+body.traditional footer { border-top: 0; }
+
+/* A shorter footer */
+body.traditional footer { padding: 18px 16px 22px; }
+footer .script { font: italic 500 26px/1.4 "Cormorant Garamond", Georgia, serif; letter-spacing: .04em; }
+footer p { font-size: 11px; }
+footer .footer-om { margin-top: 8px; font-size: 16px; line-height: 1.8; }
+footer .divider { margin-top: 8px; margin-bottom: 0; }
+footer .divider svg { width: 32px; height: 21px; }
+
+/* The left lotus sprig mirrored onto the right: the same artwork, flipped and softly cut out */
+.template::after { content: ""; position: absolute; inset: 0; pointer-events: none; transform: scaleX(-1);
+  background: url("images/invite-art.jpg?v=29") center / cover;
+  -webkit-mask-image: radial-gradient(ellipse 22% 13% at 3% 36.5%, #000 72%, transparent 100%);
+  mask-image: radial-gradient(ellipse 22% 13% at 3% 36.5%, #000 72%, transparent 100%); }
+/* Gold frame around the outside of the whole card, so it never crosses the lotuses */
+.template { box-shadow: 0 0 0 3px #e3c27a, 0 0 0 6px #333d30, 0 0 0 7px rgba(227, 194, 122, .8), 0 14px 36px 7px rgba(0, 0, 0, .35); }
+
+/* The decorated elephant from the original template, standing by the lower lotuses */
+.elephant { position: absolute; left: 1cqw; top: 106cqw; width: 26cqw; height: auto; pointer-events: none; filter: drop-shadow(0 2px 3px rgba(24, 36, 18, .45)); }

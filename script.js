@@ -1,10 +1,3 @@
-if (RSVP_FORM_URL) {
-  const button = document.getElementById("rsvp-button");
-  button.href = RSVP_FORM_URL;
-  button.hidden = false;
-  document.getElementById("rsvp-note").textContent = "Please let us know if you can come.";
-}
-
 // The invitation starts closed; tapping its cover swings it open.
 // Until then the page cannot be scrolled.
 function lockScrolling(locked) {
