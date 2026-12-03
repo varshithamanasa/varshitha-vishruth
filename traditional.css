@@ -117,3 +117,4 @@ html.locked, html.locked body { overflow: hidden; overscroll-behavior: none; }
   .invite-top, .invite-words > * { opacity: 1; }
   .book.open .invite-top, .book.open .invite-words > * { animation: none; }
 }
+footer .divider { margin: 22px auto 0; }
