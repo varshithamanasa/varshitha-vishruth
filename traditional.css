@@ -14,7 +14,7 @@ footer .footer-om { margin-top: 30px; font: 500 20px/2 "Noto Serif Kannada", ser
 /* the rest is centred, between the flower sprig and the lower lotuses */
 .invite-words { position: absolute; top: 22cqw; height: 119cqw; left: 18cqw; right: 18cqw; display: flex; flex-direction: column; justify-content: center; gap: 3.46cqw;
   font: 600 4.32cqw/1.32 "Cormorant Garamond", Georgia, serif; font-variant-numeric: lining-nums; }
-.request { font-style: italic; padding: 0 2cqw; position: relative; top: -4.5cqw; }
+.request { font-style: italic; padding: 0 2cqw; position: relative; top: -9.5cqw; }
 .invite-words h1, .invite-words h2 { font: 400 12.96cqw/1.15 "Great Vibes", cursive; color: #ffe8ac; margin: 0; white-space: nowrap; }
 .invite-words .amp { font: 400 5.94cqw/.9 "Great Vibes", cursive; color: #ffe8ac; }
 .date { text-transform: uppercase; letter-spacing: .18em; font-size: 3.78cqw; margin-top: 3.24cqw; }
@@ -145,5 +145,11 @@ footer .divider svg { width: 32px; height: 21px; }
 /* Gold frame around the outside of the whole card, so it never crosses the lotuses */
 .template { box-shadow: 0 0 0 3px #e3c27a, 0 0 0 6px #333d30, 0 0 0 7px rgba(227, 194, 122, .8), 0 14px 36px 7px rgba(0, 0, 0, .35); }
 
-/* The decorated elephant from the original template, standing by the lower lotuses */
-.elephant { position: absolute; left: 1cqw; top: 106cqw; width: 26cqw; height: auto; pointer-events: none; filter: drop-shadow(0 2px 3px rgba(24, 36, 18, .45)); }
+/* Second blessing under the bottom lotuses: the card grows a strip of plain sage to hold it */
+.template { aspect-ratio: 1031 / 1960; background: url("images/invite-art.jpg?v=29") top center / 100% auto no-repeat, url("images/sage.jpg") bottom center / 100% auto; }
+.template::after { background: url("images/invite-art.jpg?v=29") top center / 100% auto no-repeat; }
+.om-bottom { position: absolute; left: 0; right: 0; bottom: 5cqw; white-space: nowrap; }
+/* feather the join so the added strip does not show an edge */
+.template::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 17cqw; pointer-events: none;
+  background: url("images/sage.jpg") bottom center / 100% auto;
+  -webkit-mask-image: linear-gradient(transparent, #000 5cqw); mask-image: linear-gradient(transparent, #000 5cqw); }
