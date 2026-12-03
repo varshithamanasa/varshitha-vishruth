@@ -14,7 +14,7 @@ footer .footer-om { margin-top: 30px; font: 500 20px/2 "Noto Serif Kannada", ser
 /* the rest is centred, between the flower sprig and the lower lotuses */
 .invite-words { position: absolute; top: 22cqw; height: 119cqw; left: 18cqw; right: 18cqw; display: flex; flex-direction: column; justify-content: center; gap: 3.46cqw;
   font: 600 4.32cqw/1.32 "Cormorant Garamond", Georgia, serif; font-variant-numeric: lining-nums; }
-.request { font-style: italic; padding: 0 2cqw; position: relative; top: -9.5cqw; }
+.request { font-style: italic; padding: 0 2cqw; position: relative; top: -9cqw; }
 .invite-words h1, .invite-words h2 { font: 400 12.96cqw/1.15 "Great Vibes", cursive; color: #ffe8ac; margin: 0; white-space: nowrap; }
 .invite-words .amp { font: 400 5.94cqw/.9 "Great Vibes", cursive; color: #ffe8ac; }
 .date { text-transform: uppercase; letter-spacing: .18em; font-size: 3.78cqw; margin-top: 3.24cqw; }
@@ -153,3 +153,18 @@ footer .divider svg { width: 32px; height: 21px; }
 .template::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 17cqw; pointer-events: none;
   background: url("images/sage.jpg") bottom center / 100% auto;
   -webkit-mask-image: linear-gradient(transparent, #000 5cqw); mask-image: linear-gradient(transparent, #000 5cqw); }
+
+/* Times sit halfway between the two lines, so a single time is not stuck at the top */
+body.traditional .card ul { display: flex; flex-direction: column; justify-content: center; }
+
+/* Names and date follow the invite sentence upwards, to even out the spacing */
+.invite-words > :not(.request) { position: relative; top: -2cqw; }
+
+/* Date and temple set as one piece: THURSDAY between fine gold lines, then the temple under a small diamond */
+.date { display: flex; flex-direction: column; align-items: center; font-size: 3.4cqw; letter-spacing: .38em; color: #f6dfa2; }
+.date strong { font-size: 7cqw; line-height: 1.25; margin-top: .6cqw; }
+.date .venue { display: flex; flex-direction: column; align-items: center; margin-top: 1.6cqw; text-transform: uppercase; letter-spacing: .2em; font-size: 3.5cqw; color: #fff8e4; white-space: nowrap; }
+.date .venue::before { content: ""; width: 1.7cqw; height: 1.7cqw; margin-bottom: 1.8cqw; rotate: 45deg; background: #7d2e34; border: 1px solid #e3c27a; }
+.date .day-name { display: flex; align-items: center; gap: 2.6cqw; }
+.date .day-name::before, .date .day-name::after { content: ""; width: 10cqw; height: 1px; background: linear-gradient(90deg, transparent, #e3c27a); }
+.date .day-name::after { transform: scaleX(-1); }
