@@ -9,7 +9,7 @@ body.traditional nav { background: rgba(51, 61, 48, .96); }
 /* top line sits between the two corner lotuses */
 .invite-top { position: absolute; top: 6cqw; left: 18.5cqw; width: 65cqw; white-space: nowrap; }
 .om { font: 500 3.8cqw/1.6 "Noto Serif Kannada", serif; color: #f6dfa2; }
-footer .footer-om { margin-top: 18px; font: 500 15px/1.6 "Noto Serif Kannada", serif; letter-spacing: 0; text-transform: none; color: #f6dfa2; }
+footer .footer-om { margin-top: 30px; font: 500 20px/2 "Noto Serif Kannada", serif; letter-spacing: .04em; word-spacing: .3em; text-transform: none; color: #f6dfa2; }
 
 /* the rest is centred, between the flower sprig and the lower lotuses */
 .invite-words { position: absolute; top: 22cqw; height: 119cqw; left: 18cqw; right: 18cqw; display: flex; flex-direction: column; justify-content: center; gap: 3.46cqw;
