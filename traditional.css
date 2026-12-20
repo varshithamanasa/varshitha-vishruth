@@ -265,3 +265,8 @@ body.traditional .links a:hover { background: var(--wine); color: #fffaf3; }
 body.traditional footer { padding: 34px 16px 30px; }
 body.traditional footer .script { font: 400 40px/1.4 "Great Vibes", cursive; letter-spacing: 0; }
 body.traditional footer p:not(.script) { font-size: 12px; letter-spacing: .42em; color: var(--gold-deep); }
+
+/* Keep Directions and Add to calendar side by side on phones */
+body.traditional .card { padding-inline: 16px; }
+body.traditional .card .links { gap: 8px; flex-wrap: nowrap; }
+body.traditional .card .links a { letter-spacing: .1em; padding: 10px 10px; }
