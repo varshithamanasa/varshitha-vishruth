@@ -270,3 +270,6 @@ body.traditional footer p:not(.script) { font-size: 12px; letter-spacing: .42em;
 body.traditional .card { padding-inline: 16px; }
 body.traditional .card .links { gap: 8px; flex-wrap: nowrap; }
 body.traditional .card .links a { letter-spacing: .1em; padding: 10px 10px; }
+
+/* The design is made for a light page: ask browsers not to recolour it in dark or night mode */
+:root { color-scheme: only light; }
