@@ -180,3 +180,43 @@ body.traditional .card ul { display: flex; flex-direction: column; justify-conte
 /* With nothing under the bottom lotuses, the card ends just below them */
 .template { aspect-ratio: 1031 / 1830; }
 .template::before { display: none; }
+
+/* Cream mandapa design: garlands on top, brass elephant and lotuses below */
+.template { aspect-ratio: 100 / 218; background: url("images/mandap-top.png") top center / 100% auto no-repeat,
+  url("images/mandap-bottom.png") bottom center / 100% auto no-repeat, #e8ddd9; }
+.template::before, .template::after { display: none; }
+.invite-top { top: 32cqw; left: 0; right: 0; width: auto; }
+.invite-words { top: 49cqw; }
+.template .om { color: #8a2433; text-shadow: none; }
+.template .invite-words p, .template .invite-words .parents, .template .date, .template .date span { color: #4a4413; text-shadow: none; }
+.template .invite-words h1, .template .invite-words h2, .template .invite-words .amp, .template .date strong { color: #a52c3d; text-shadow: none; }
+
+/* The whole page in the invitation's colours: cream, lotus maroon, olive and gold */
+body.traditional { --night: #f3ebe5; --plum: #e8ddd9; --wine: #8a2433; --gold: #b98a3c; --gold-deep: #7a5a14; --ivory: #fffaf3; --ink: #4a4413; color: var(--ink); }
+body.traditional nav { background: rgba(243, 235, 229, .96); border-bottom-color: rgba(185, 138, 60, .4); }
+body.traditional nav a { color: var(--wine); }
+body.traditional nav .brand { color: var(--wine); }
+body.traditional .template { box-shadow: 0 0 0 3px #c99b4a, 0 0 0 6px #f3ebe5, 0 0 0 7px rgba(185, 138, 60, .8), 0 14px 30px 7px rgba(74, 40, 20, .18); }
+.divider::before, .divider::after { background: linear-gradient(90deg, transparent, #b98a3c); }
+.divider svg { stroke: #b98a3c; }
+.trad-only .countdown { color: var(--ink); border-color: rgba(185, 138, 60, .55); }
+.trad-only .countdown div + div { border-color: rgba(185, 138, 60, .45); }
+.trad-only .countdown strong { color: var(--wine); }
+body.traditional .button { color: #fffaf3; }
+body.traditional .events { background: var(--plum); color: var(--ink); text-shadow: none; }
+body.traditional .events .eyebrow { color: var(--gold-deep); }
+body.traditional .events h2 { color: var(--wine); }
+body.traditional .card { background: #fbf6f0; border-color: var(--gold); outline-color: rgba(185, 138, 60, .55); box-shadow: 0 18px 36px rgba(74, 40, 20, .12); }
+body.traditional .day strong, body.traditional .card h3, body.traditional .card b { color: var(--wine); }
+body.traditional .day span { color: var(--gold-deep); }
+body.traditional .card ul { border-color: rgba(185, 138, 60, .45); }
+.card-icon { stroke: var(--wine); filter: none; }
+body.traditional .links a { color: #fffaf3; }
+body.traditional footer p { color: var(--ink); }
+body.traditional footer .script { color: var(--wine); }
+/* Cover: the same garlands and lotuses as the card inside */
+.face { background: url("images/mandap-top.png") top center / 100% auto no-repeat, url("images/mandap-bottom.png") bottom center / 100% auto no-repeat, #e8ddd9; text-shadow: none; color: var(--ink); }
+.face::before { display: none; }
+.face .cover-lotus { visibility: hidden; }
+.cover-initials { color: var(--wine); }
+.face .cover-hint { color: #fffaf3; }
