@@ -220,3 +220,48 @@ body.traditional footer .script { color: var(--wine); }
 .face .cover-lotus { visibility: hidden; }
 .cover-initials { color: var(--wine); }
 .face .cover-hint { color: #fffaf3; }
+
+/* Dress code: a small spaced label between fine gold lines, the style in script below */
+body.traditional .card li.dress { align-items: center; margin-top: 14px; }
+.dress-label { display: flex; align-items: center; gap: 12px; font-size: 11px; letter-spacing: .34em; text-transform: uppercase; color: var(--gold-deep); }
+.dress-label::before, .dress-label::after { content: ""; width: 34px; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+.dress-label::after { transform: scaleX(-1); }
+.dress-style { font: 400 38px/1.35 "Great Vibes", cursive; color: var(--wine); }
+
+/* Elegant finish for the whole page: one serif voice, finer lines, more breathing room */
+body.traditional { font: 500 19px/1.6 "Cormorant Garamond", Georgia, serif; font-variant-numeric: lining-nums; }
+body.traditional nav { height: 58px; border-bottom: 1px solid rgba(185, 138, 60, .28); }
+body.traditional nav a { font: 600 14px "Cormorant Garamond", serif; letter-spacing: .32em; }
+body.traditional nav .brand { font: 400 30px "Great Vibes", cursive; letter-spacing: .02em; text-transform: none; }
+
+/* page fades gently from one part to the next instead of changing in hard bands */
+body.traditional .events { background: linear-gradient(var(--night), var(--plum) 16%, var(--plum) 84%, var(--night)); padding: 56px 24px 80px; }
+.divider { max-width: 280px; }
+.divider svg { width: 36px; height: 24px; stroke-width: 1.1; }
+.invite-card .divider { margin-top: 40px; }
+
+.trad-only .countdown { margin-top: 22px; max-width: 360px; border: 0; padding: 0; }
+.trad-only .countdown div + div { border-left-color: rgba(185, 138, 60, .3); }
+.trad-only .countdown strong { font-weight: 500; font-size: 40px; }
+.trad-only .countdown span { font: 600 11px "Cormorant Garamond", serif; letter-spacing: .28em; color: var(--gold-deep); }
+
+body.traditional .button { font: 600 14px "Cormorant Garamond", serif; letter-spacing: .36em; padding: 15px 44px 15px 49px; border: 1px solid var(--gold); outline: 1px solid rgba(185, 138, 60, .55); outline-offset: 4px; }
+.invite-card .button { margin-top: 34px; }
+
+body.traditional .events .eyebrow { font: 600 13px "Cormorant Garamond", serif; letter-spacing: .42em; }
+body.traditional .events h2 { margin-bottom: 36px; }
+body.traditional .cards { gap: 36px; max-width: 820px; }
+body.traditional .card { width: 100%; max-width: 380px; margin-inline: auto; border-width: 1px; outline-color: rgba(185, 138, 60, .4); outline-offset: -8px; padding: 52px 28px 38px; box-shadow: 0 24px 48px -20px rgba(74, 40, 20, .22); }
+body.traditional .card::before { width: 9px; height: 9px; top: -5px; border-width: 1px; }
+.card-icon { width: 48px; height: 48px; stroke-width: 1.6; }
+body.traditional .day strong { font-size: 72px; font-weight: 500; }
+body.traditional .day span { font-size: 12px; letter-spacing: .36em; }
+body.traditional .card h3 { font: 400 46px/1.3 "Great Vibes", cursive; margin: 14px 0 12px; }
+body.traditional .card b { font-weight: 600; letter-spacing: .06em; }
+address strong { font-size: 21px; }
+body.traditional .links a { background: transparent; color: var(--wine); border: 1px solid rgba(185, 138, 60, .8); font: 600 12px "Cormorant Garamond", serif; letter-spacing: .14em; text-transform: uppercase; padding: 10px 11px; white-space: nowrap; }
+body.traditional .links a:hover { background: var(--wine); color: #fffaf3; }
+
+body.traditional footer { padding: 34px 16px 30px; }
+body.traditional footer .script { font: 400 40px/1.4 "Great Vibes", cursive; letter-spacing: 0; }
+body.traditional footer p:not(.script) { font-size: 12px; letter-spacing: .42em; color: var(--gold-deep); }
